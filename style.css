@@ -34,5 +34,14 @@ footer a:hover{text-decoration:underline}
 .menu summary:hover{text-decoration:underline}
 .menu summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .menu.current summary{color:var(--accent);font-weight:600}
-.menu ul{list-style:none;padding:6px 0;position:absolute;top:100%;right:-16px;width:max-content;background:#fff;border:1px solid var(--line);z-index:5}
+.menu ul{list-style:none;padding:6px 0;position:absolute;top:100%;left:-16px;width:max-content;background:#fff;border:1px solid var(--line);z-index:5}
+.menu.end ul{left:auto;right:-16px}
 .menu li a{display:block;padding:0 16px;white-space:nowrap}
+/* Inner pages: page title block, simple lists, book facts */
+.pagehead{padding:44px 0 36px}.pagehead p{margin-top:12px}.pagehead .lede{font-size:19px}
+.list{list-style:none;padding:0}.list li+li{margin-top:16px}
+.list .meta{display:block;font-size:15px;color:var(--soft)}
+.list.inline{display:flex;flex-wrap:wrap;gap:0 24px}.list.inline li+li{margin-top:0}.list.inline a{line-height:44px}
+.row .note{margin-top:24px;font-size:15px}
+.facts{margin-top:22px}.facts div+div{margin-top:12px}.facts dt{font-weight:600}
+@media(max-width:700px){.pagehead{padding:20px 0 28px}}
