@@ -26,3 +26,13 @@ footer a{color:var(--soft);font-size:15px;line-height:44px;text-decoration:none}
 footer a:hover{text-decoration:underline}
 @media(max-width:920px){footer .wrap{margin:0 24px}}
 @media(max-width:700px){.row{grid-template-columns:minmax(0,1fr);padding:34px 0}header .wrap{padding-top:12px;padding-bottom:8px}}
+/* Teaching dropdown in the menu (see menu.js) */
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;line-height:44px;color:var(--ink)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 3px 8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.menu summary:hover{text-decoration:underline}
+.menu summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.menu.current summary{color:var(--accent);font-weight:600}
+.menu ul{list-style:none;padding:6px 0;position:absolute;top:100%;right:-16px;width:max-content;background:#fff;border:1px solid var(--line);z-index:5}
+.menu li a{display:block;padding:0 16px;white-space:nowrap}
