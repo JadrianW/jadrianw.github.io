@@ -9,6 +9,18 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="menu.js" defer></script>
+<style>
+.bookgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.bookgrid img{display:block;width:100%;height:auto}
+.bookgrid{padding-bottom:64px}
+.bookgrid p{margin:0 0 16px}
+.bookgrid .facts{margin-top:24px}
+.bookgrid h2{font-size:20px;margin-top:32px}
+.bookgrid .sep{margin-top:10px}
+.bookgrid .note{font-size:15px;margin-top:14px}
+@media(max-width:800px){.bookgrid{grid-template-columns:minmax(0,1fr);gap:32px}.bookgrid img{max-width:280px}}
+.sep{display:block;line-height:2}.sep li{display:inline;margin:0!important;white-space:nowrap}.sep li:not(:last-child)::after{content:"|";margin:0 12px;color:var(--soft)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -30,24 +42,23 @@
 <main id="main" class="wrap">
 <section class="pagehead">
   <h1><em>Parks and Recreation</em> and Economics</h1>
-  <p class="soft lede">Routledge, 2021</p>
+  <p class="soft lede">The greatest city in America may also be the greatest way to learn about economics.</p>
 </section>
-<section class="row">
-  <h2>About the book</h2>
+<section class="bookgrid">
   <div>
-    <p>Each chapter highlights key scenes and episodes from <em>Parks and Recreation</em> that show the characters experiencing economics. Topics include specialization, the spread of fast-food restaurants, government aid versus private ownership of city amenities, and incentives.</p>
-    <p>It's a fun way into the principles of economics, whether you're a fan of the show or just curious.</p>
+    <img src="book-cover.jpg" width="460" height="672" alt="Cover of Parks and Recreation and Economics by Jadrian Wooten, showing a stack of waffles with syrup being poured over them">
+  </div>
+  <div>
+    <p>This book provides an in-depth look at the primary foundations of economics explored through the lens of the Pawnee Department of Parks and Recreation. Each episode of the hit television series, <em>Parks and Recreation</em>, includes material to help an eager learner understand the basics of one of the most fascinating fields of study.</p>
+    <p>Whether you've wondered how economists determine specialization or why fast-food restaurants continue to pop up around your neighborhood, the same situations have occurred in Pawnee. Each chapter highlights key scenes or major episodes that demonstrate how the characters experience economics in the exact same way the rest of us do. The book explores questions such as whether governments should try to help people with direct interaction or sell off all the swings to private corporations. Learn how incentives can make Jerry appear to be a more productive employee short-term, but end up causing chaos.</p>
+    <p>This book is a must-read for anyone looking for a fun way to learn the principles of economics, including as a supplementary text, and for all fans of <em>Parks and Recreation</em>. Take the advice of Tom and Donna and treat yo' self to this key read.</p>
     <dl class="facts">
       <div><dt>Publisher</dt><dd>Routledge, in the Economics and Popular Culture series</dd></div>
       <div><dt>Format</dt><dd>Paperback, 144 pages</dd></div>
       <div><dt>ISBN</dt><dd>9780367557331</dd></div>
     </dl>
-  </div>
-</section>
-<section class="row">
-  <h2>Where to buy</h2>
-  <div>
-    <ul class="list">
+    <h2>Where to buy</h2>
+    <ul class="list sep">
       <li><a href="https://amzn.to/3qTEgaa">Amazon</a></li>
       <li><a href="https://www.routledge.com/Parks-and-Recreation-and-Economics/Wooten/p/book/9780367557331">Routledge</a></li>
       <li><a href="https://www.barnesandnoble.com/w/parks-and-recreation-and-economics-jadrian-wooten/1138501538?ean=9780367557331">Barnes &amp; Noble</a></li>
@@ -55,12 +66,8 @@
       <li><a href="https://www.walmart.com/ip/Routledge-Economics-and-Popular-Culture-Parks-and-Recreation-and-Economics-Paperback/306921534">Walmart</a></li>
     </ul>
     <p class="soft note">The links above are Amazon affiliate links. As an Amazon Associate, I earn from qualifying purchases, which means I earn a small amount of money at no extra cost to you. That money is donated back to student scholarships at the end of each academic year. It's a small way to redirect some of Amazon's profit back to student support.</p>
-  </div>
-</section>
-<section class="row">
-  <h2>Classroom resources</h2>
-  <div>
-    <p>Looking for ways to use the show in class? See my <a href="resources.html">teaching resources</a>.</p>
+    <h2>Classroom resources</h2>
+    <p style="margin-top:10px">Looking for ways to use the show in class? See my <a href="resources.html">teaching resources</a>.</p>
   </div>
 </section>
 </main>
