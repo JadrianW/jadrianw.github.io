@@ -13,7 +13,8 @@
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
 .stats .num{font-size:clamp(36px,6vw,48px);line-height:1.1;font-weight:600;color:var(--accent);margin-bottom:4px}
 .stats p{font-size:15px}
-.todo{border:1px dashed var(--accent);padding:20px;color:var(--accent)}
+.map{position:relative;width:100%;aspect-ratio:4/3;border:1px solid var(--line,#e3e5ea)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:560px){.stats{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -58,7 +59,8 @@
 <section class="row">
   <h2>Map</h2>
   <div>
-    <p class="todo">PLACEHOLDER: the stadium map goes here. Needs the map link from the Wix page.</p>
+    <div class="map"><iframe src="https://www.google.com/maps/d/embed?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b&amp;ehbc=2E312F" title="Map of stadiums Jadrian Wooten has visited" loading="lazy"></iframe></div>
+    <p class="soft"><a href="https://www.google.com/maps/d/viewer?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b">Open the map in Google Maps</a></p>
   </div>
 </section>
 <section class="row">
