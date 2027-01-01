@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Teaching resources | Jadrian Wooten</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Classroom activities, pop culture sites, papers on teaching, and assessment tools for economics instructors from Jadrian Wooten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="menu.js" defer></script>
+<style>
+.filter{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
+.filter button{font:inherit;font-size:15px;line-height:1;padding:11px 14px;min-height:44px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:0;cursor:pointer}
+.filter button:hover{border-color:var(--accent)}
+.filter button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.filter button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.count{margin-top:14px;font-size:15px}
+.acts{list-style:none;padding:0;margin:22px 0 40px}
+.acts>li{padding:26px 0;border-top:1px solid var(--line)}
+.acts>li:first-child{border-top:0;padding-top:0}
+.acts h3{font-size:20px}
+.acts p{margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:15px;color:var(--soft);list-style:none;padding:0}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+  <a class="name" href="index.html">Jadrian Wooten</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <details class="menu"><summary>Teaching</summary><ul><li><a href="principlesofmicro.html">Principles of Microeconomics</a></li><li><a href="economicsofcrime.html">Economics of Crime</a></li></ul></details>
+    <a href="resources.html" aria-current="page">Resources</a>
+    <a href="cv.pdf">CV</a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+<section class="pagehead">
+  <h1>Teaching resources</h1>
+  <p class="soft lede">Ideas and tools for instructors who want to engage their students.</p>
+</section>
+<section>
+  <h2>Classroom activities</h2>
+  <p class="soft" style="margin-top:6px">Each activity has its own page with what you need, how to set it up, and questions to ask. Pick a topic to narrow the list.</p>
+  <div class="filter" hidden role="group" aria-label="Filter by topic">
+    <button type="button" aria-pressed="false">All</button>
+    <button type="button" aria-pressed="false">Demand vs. quantity demanded</button>
+    <button type="button" aria-pressed="false">Price discrimination</button>
+  </div>
+  <p class="count soft" id="count" aria-live="polite"></p>
+  <ul class="acts">
+      <li data-topic="Demand vs. quantity demanded">
+        <h3><a href="activity-demand-schedule.html">Auctioning Pizza to Introduce Demand</a></h3>
+        <p>Students bid on a meal as the price rises, and the class builds a demand schedule from who's still in.</p>
+        <ul class="tags"><li>Demand vs. quantity demanded</li><li>Food</li></ul>
+      </li>
+      <li data-topic="Price discrimination">
+        <h3><a href="activity-price-discrimination.html">Selling Cupcakes to Introduce Price Discrimination</a></h3>
+        <p>Students submit the price they'd pay for a cupcake, and I sell to the highest bidders one at a time, each at the price they named.</p>
+        <ul class="tags"><li>Price discrimination</li><li>Food</li></ul>
+      </li>
+  </ul>
+</section>
+<section class="row">
+  <h2>Start here</h2>
+  <div>
+    <p>A great first stop is Julien Picault's <a href="https://www.theecontoolbox.com/"><em>The Economics Instructor's Toolbox</em></a>.</p>
+    <p>If you teach high school or are new to teaching college, I'm happy to help, so please <a href="mailto:jadrian@vt.edu">reach out</a>.</p>
+  </div>
+</section>
+<section class="row">
+  <h2>Economics and pop culture</h2>
+  <div>
+    <p class="soft" style="margin-bottom:14px">Sites full of clips and ideas from TV shows and movies, organized by show.</p>
+    <ul class="list">
+      <li><a href="http://econ.video">Economics Media Library</a><span class="meta">econ.video</span></li>
+      <li><a href="http://www.economicsofparksandrec.com"><em>Parks and Recreation</em></a><span class="meta">economicsofparksandrec.com</span></li>
+      <li><a href="http://breakingbadecon.wordpress.com"><em>Breaking Bad</em></a><span class="meta">breakingbadecon.wordpress.com</span></li>
+      <li><a href="http://bazinganomics.com"><em>The Big Bang Theory</em></a><span class="meta">bazinganomics.com</span></li>
+      <li><a href="https://modernfamilyecon.com/"><em>Modern Family</em></a><span class="meta">modernfamilyecon.com</span></li>
+      <li><a href="http://moneyballsimulator.info"><em>Moneyball</em></a><span class="meta">moneyballsimulator.info</span></li>
+      <li><a href="http://www.teachingwithsuperstore.com"><em>Superstore</em></a><span class="meta">teachingwithsuperstore.com</span></li>
+    </ul>
+  </div>
+</section>
+<section class="row">
+  <h2>Papers on teaching</h2>
+  <div>
+    <p>Most of my papers on teaching with pop culture are in the <a href="research.html#media">Teaching with media</a> section of my research page. These are free to read:</p>
+    <ul class="list">
+      <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3125143">Adam Ruins Everything, Except Economics</a><span class="meta">SSRN</span></li>
+      <li><a href="http://downloads.journalofeconomicsteaching.org/3/1/1-4.pdf">Lesson Plans for Teaching Economics with The Big Bang Theory</a><span class="meta"><em>Journal of Economics Teaching</em> (PDF)</span></li>
+      <li><a href="https://www.economics-finance.org/jefe/issues/JEFE-Vol-15-Num-2-Summer-2016.pdf">Art of Econ: Incorporating the Arts Through Active Learning Assessments in Principles Courses</a><span class="meta"><em>Journal of Economics and Finance Education</em> (PDF of the full issue)</span></li>
+    </ul>
+  </div>
+</section>
+<section class="row">
+  <h2>Assessment</h2>
+  <div>
+    <ul class="list">
+      <li><a href="https://bensresearch.com/software/#random">Random assignment tool</a><span class="meta">bensresearch.com</span></li>
+      <li><a href="http://econkahoot.wordpress.com">Economics Kahoots</a><span class="meta">econkahoot.wordpress.com</span></li>
+    </ul>
+  </div>
+</section>
+<section class="row">
+  <h2>Newsletter</h2>
+  <div>
+    <p><a href="https://www.mondayeconomist.com"><em>Monday Morning Economist</em></a> is my weekly newsletter on the economics behind current events and pop culture.</p>
+  </div>
+</section>
+<script>
+(function(){
+  var bar=document.querySelector('.filter'); if(!bar) return; bar.hidden=false;
+  var items=[].slice.call(document.querySelectorAll('.acts > li')), btns=[].slice.call(bar.querySelectorAll('button')), out=document.getElementById('count');
+  function apply(t){
+    var n=0; items.forEach(function(li){var show=t==='All'||li.getAttribute('data-topic')===t; li.classList.toggle('hidden',!show); if(show)n++;});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.textContent===t?'true':'false');});
+    out.textContent=n+(n===1?' activity':' activities')+(t==='All'?'':' on '+t.toLowerCase());
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.textContent);});});
+  apply('All');
+})();
+</script>
+</main>
+
+<footer><nav class="wrap" aria-label="Profiles">
+  <a href="https://scholar.google.com/citations?user=FUl4oMsAAAAJ">Google Scholar</a>
+  <a href="https://orcid.org/0000-0002-7838-9349">ORCID</a>
+  <a href="https://www.linkedin.com/pub/jadrian-wooten/22/670/373">LinkedIn</a>
+  <a href="https://www.instagram.com/wootenomics">Instagram</a>
+  <a href="https://www.facebook.com/Wootenomics">Facebook</a>
+  <a href="https://www.twitter.com/Wootenomics">Twitter</a>
+  <a href="https://www.youtube.com/channel/UCKEuYM1RViaIxxdLIxBuTYQ">YouTube</a>
+</nav></footer>
+</body>
+</html>
