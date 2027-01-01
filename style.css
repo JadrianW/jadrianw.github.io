@@ -1,7 +1,7 @@
 /* Shared by every page. Change a color here and it changes everywhere. */
 :root{--ink:#1d2433;--soft:#5a6070;--accent:#861f41;--line:#e3e1dd}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.65 "Work Sans",Arial,sans-serif;overflow-x:clip}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.65 "Lato",Arial,sans-serif;overflow-x:clip}
 .wrap{max-width:920px;margin:auto;padding:0 24px}
 h1,h2,h3,p,ul,ol,dl,dd{margin:0}
 h1{font-size:clamp(36px,6vw,54px);line-height:1.08;font-weight:600;letter-spacing:-.02em}
