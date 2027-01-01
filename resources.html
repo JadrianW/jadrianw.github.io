@@ -4,11 +4,26 @@
 <meta charset="utf-8">
 <title>Teaching resources | Jadrian Wooten</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Resources for economics instructors: pop culture sites, papers on teaching, and assessment tools from Jadrian Wooten.">
+<meta name="description" content="Classroom activities, pop culture sites, papers on teaching, and assessment tools for economics instructors from Jadrian Wooten.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;0,600;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="menu.js" defer></script>
+<style>
+.filter{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
+.filter button{font:inherit;font-size:15px;line-height:1;padding:11px 14px;min-height:44px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:0;cursor:pointer}
+.filter button:hover{border-color:var(--accent)}
+.filter button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.filter button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.count{margin-top:14px;font-size:15px}
+.acts{list-style:none;padding:0;margin:22px 0 40px}
+.acts>li{padding:26px 0;border-top:1px solid var(--line)}
+.acts>li:first-child{border-top:0;padding-top:0}
+.acts h3{font-size:20px}
+.acts p{margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:15px;color:var(--soft);list-style:none;padding:0}
+.hidden{display:none}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -32,6 +47,40 @@
   <h1>Teaching resources</h1>
   <p class="soft lede">Ideas and tools for instructors who want to engage their students.</p>
 </section>
+<section>
+  <h2>Classroom activities</h2>
+  <p class="soft" style="margin-top:6px">Each activity has its own page with what you need, how to set it up, and questions to ask. Pick a topic to narrow the list.</p>
+  <div class="filter" hidden role="group" aria-label="Filter by topic">
+    <button type="button" aria-pressed="false">All</button>
+    <button type="button" aria-pressed="false">Demand</button>
+    <button type="button" aria-pressed="false">Consumer choice</button>
+    <button type="button" aria-pressed="false">Market structure</button>
+    <button type="button" aria-pressed="false">Efficiency and equity</button>
+  </div>
+  <p class="count soft" id="count" aria-live="polite"></p>
+  <ul class="acts">
+      <li data-topic="Demand">
+        <h3><a href="activity-demand-schedule.html">Demand schedule and curve</a></h3>
+        <p>Students bid on a pizza in an auction, and the class builds a demand schedule and curve from the bids.</p>
+        <ul class="tags"><li>Demand</li><li>Food</li></ul>
+      </li>
+      <li data-topic="Efficiency and equity">
+        <h3><a href="activity-price-discrimination.html">Price discrimination</a></h3>
+        <p>Students submit sealed bids for cupcakes without knowing how many there are, and the top bidders each pay what they bid.</p>
+        <ul class="tags"><li>Efficiency and equity</li><li>Food</li></ul>
+      </li>
+      <li data-topic="Market structure">
+        <h3><a href="activity-product-differentiation.html">Product differentiation</a></h3>
+        <p>Students taste six unlabeled ice creams and try to pick out the premium brand.</p>
+        <ul class="tags"><li>Market structure</li><li>Food</li></ul>
+      </li>
+      <li data-topic="Consumer choice">
+        <h3><a href="activity-diminishing-marginal-utility.html">Diminishing marginal utility</a></h3>
+        <p>Students compete to eat mini donuts in three minutes, and the class watches the enjoyment fade.</p>
+        <ul class="tags"><li>Consumer choice</li><li>Food</li></ul>
+      </li>
+  </ul>
+</section>
 <section class="row">
   <h2>Start here</h2>
   <div>
@@ -42,6 +91,7 @@
 <section class="row">
   <h2>Economics and pop culture</h2>
   <div>
+    <p class="soft" style="margin-bottom:14px">Sites full of clips and ideas from TV shows and movies, organized by show.</p>
     <ul class="list">
       <li><a href="http://econ.video">Economics Media Library</a><span class="meta">econ.video</span></li>
       <li><a href="http://www.economicsofparksandrec.com"><em>Parks and Recreation</em></a><span class="meta">economicsofparksandrec.com</span></li>
@@ -79,6 +129,19 @@
     <p><a href="https://www.mondayeconomist.com"><em>Monday Morning Economist</em></a> is my weekly newsletter on the economics behind current events and pop culture.</p>
   </div>
 </section>
+<script>
+(function(){
+  var bar=document.querySelector('.filter'); if(!bar) return; bar.hidden=false;
+  var items=[].slice.call(document.querySelectorAll('.acts > li')), btns=[].slice.call(bar.querySelectorAll('button')), out=document.getElementById('count');
+  function apply(t){
+    var n=0; items.forEach(function(li){var show=t==='All'||li.getAttribute('data-topic')===t; li.classList.toggle('hidden',!show); if(show)n++;});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.textContent===t?'true':'false');});
+    out.textContent=n+(n===1?' activity':' activities')+(t==='All'?'':' on '+t.toLowerCase());
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.textContent);});});
+  apply('All');
+})();
+</script>
 </main>
 
 <footer><nav class="wrap" aria-label="Profiles">
