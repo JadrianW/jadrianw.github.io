@@ -10,13 +10,21 @@
 <link rel="stylesheet" href="style.css">
 <script src="menu.js" defer></script>
 <style>
+.sq{padding:40px 0}
+.sq+.sq{border-top:1px solid var(--line,#e3e5ea)}
+.sq .text{max-width:760px}
+.sq .text p{margin:0 0 16px}
+.sq .text p:last-child{margin-bottom:0}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.stats>div{border:1px solid var(--line,#e3e5ea);padding:24px}
-.stats .num{font-size:clamp(36px,6vw,48px);line-height:1.1;font-weight:600;color:var(--accent);margin-bottom:4px}
+.stats>div{border:1px solid var(--line,#e3e5ea);padding:28px 20px;text-align:center}
+.stats .num{font-size:clamp(40px,6vw,56px);line-height:1.1;font-weight:600;color:var(--accent);margin-bottom:6px}
 .stats p{font-size:15px}
-.map{position:relative;width:100%;aspect-ratio:4/3;border:1px solid var(--line,#e3e5ea)}
+.stats h3{margin:0}
+.sq .asof{text-align:center;margin-top:20px;font-size:15px}
+.map{position:relative;width:100%;aspect-ratio:16/10;border:1px solid var(--line,#e3e5ea)}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media(max-width:560px){.stats{grid-template-columns:minmax(0,1fr)}}
+.sq .maplink{text-align:center;margin-top:12px}
+@media(max-width:560px){.stats{grid-template-columns:minmax(0,1fr)}.map{aspect-ratio:4/5}}
 </style>
 </head>
 <body>
@@ -41,37 +49,29 @@
   <h1>Stadium Quest</h1>
   <p class="soft lede">The fun side of what I do: visiting stadiums and learning their stories.</p>
 </section>
-<section class="row">
-  <h2>Why I do it</h2>
-  <div>
+<section class="sq">
+  <div class="text">
     <p>I've always found the history behind stadiums fascinating. Some, like Fenway and Wrigley, have storied histories, yet other teams argue they can't be successful without the latest and greatest version. Some professional stadiums are relatively new, while colleges have played in theirs for decades. Pros can threaten to leave if they don't get upgrades, but colleges can't.</p>
     <p>There are so many great stories, and so much history and economics behind stadiums, that it's hard not to love them.</p>
   </div>
 </section>
-<section class="row">
-  <h2>How it started</h2>
-  <div>
+<section class="sq">
+  <div class="text">
     <p>My original goal was to see every Division I FBS football stadium. At the time there were only about 125, so it seemed manageable. Then I started attending FCS games and loved them even more. The stadiums are smaller, the sightlines are intimate, and the atmosphere is just as fun. So I expanded the goal to all Division I football stadiums, which is now around 250.</p>
     <p>Then I realized professional football isn't that different, and thankfully there aren't that many more of those stadiums. There was also a lot of crossover with baseball and soccer, so I've gone with the broadest definition of &ldquo;stadium.&rdquo;</p>
   </div>
 </section>
-<section class="row">
-  <h2>Stadiums visited</h2>
-  <div>
-    <div class="stats">
-      <div><p class="num">161</p><h3>Football</h3><p class="soft">College (Division I) and professional</p></div>
-      <div><p class="num">88</p><h3>Baseball</h3><p class="soft">Major League and Minor League</p></div>
-      <div><p class="num">20</p><h3>Soccer</h3><p class="soft">MLS and USL</p></div>
-    </div>
-    <p class="soft" style="margin-top:24px">Counts as of January 2027. I skip arenas (hockey and basketball) because they don't have the same charge as stadiums, and for college sports I stick to football.</p>
+<section class="sq" aria-label="Stadiums visited">
+  <div class="stats">
+    <div><p class="num">161</p><h3>Football</h3><p class="soft">College (Division I) and professional</p></div>
+    <div><p class="num">88</p><h3>Baseball</h3><p class="soft">Major League and Minor League</p></div>
+    <div><p class="num">20</p><h3>Soccer</h3><p class="soft">MLS and USL</p></div>
   </div>
+  <p class="soft asof">Stadiums visited, as of January 2027. I skip arenas (hockey and basketball) because they don't have the same charge as stadiums, and for college sports I stick to football.</p>
 </section>
-<section class="row">
-  <h2>Map</h2>
-  <div>
-    <div class="map"><iframe src="https://www.google.com/maps/d/embed?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b&amp;ehbc=2E312F" title="Map of stadiums Jadrian Wooten has visited" loading="lazy"></iframe></div>
-    <p class="soft"><a href="https://www.google.com/maps/d/viewer?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b" target="_blank" rel="noopener noreferrer" aria-label="Open the map in Google Maps (opens in a new tab)">Open the map in Google Maps</a></p>
-  </div>
+<section class="sq">
+  <div class="map"><iframe src="https://www.google.com/maps/d/embed?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b&amp;ehbc=2E312F" title="Map of stadiums Jadrian Wooten has visited" loading="lazy"></iframe></div>
+  <p class="soft maplink"><a href="https://www.google.com/maps/d/viewer?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b" target="_blank" rel="noopener noreferrer" aria-label="Open the map in Google Maps (opens in a new tab)">Open the map in Google Maps</a></p>
 </section>
 <section class="row">
   <h2>Hear more</h2>
