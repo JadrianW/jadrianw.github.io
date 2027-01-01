@@ -1,0 +1,28 @@
+/* Shared by every page. Change a color here and it changes everywhere. */
+:root{--ink:#1d2433;--soft:#5a6070;--accent:#861f41;--line:#e3e1dd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.65 "Work Sans",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:920px;margin:auto;padding:0 24px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+h1{font-size:clamp(36px,6vw,54px);line-height:1.08;font-weight:600;letter-spacing:-.02em}
+h2{font-size:24px;line-height:1.25;font-weight:600}
+h3{font-size:17px;line-height:1.4;font-weight:600}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.soft{color:var(--soft)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:12px;z-index:9}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px;padding-top:20px;padding-bottom:20px}
+header a{color:var(--ink);text-decoration:none;line-height:44px}
+header .name{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{color:var(--accent);font-weight:600}
+/* A page section: heading on the left, content on the right */
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:12px 48px;padding:44px 0;border-top:1px solid var(--line)}
+.row p+p{margin-top:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding-top:20px;padding-bottom:40px;max-width:872px;padding-left:0;padding-right:0}
+footer a{color:var(--soft);font-size:15px;line-height:44px;text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:920px){footer .wrap{margin:0 24px}}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr);padding:34px 0}header .wrap{padding-top:12px;padding-bottom:8px}}
