@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stadium Quest | Jadrian Wooten</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Stadium Quest is Jadrian Wooten's personal project to visit college and professional football, baseball, and soccer stadiums across the United States.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="menu.js" defer></script>
+<style>
+.sq{padding:40px 0}
+.sq .text{max-width:760px}
+.sq .text p{margin:0 0 16px}
+.sq .text p:last-child{margin-bottom:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.stats>div{border:1px solid var(--line,#e3e5ea);padding:28px 20px;text-align:center}
+.stats .num{font-size:clamp(40px,6vw,56px);line-height:1.1;font-weight:600;color:var(--accent);margin-bottom:6px}
+.stats p{font-size:15px}
+.stats .lbl{font-size:17px;font-weight:700;margin:0;color:var(--ink,#1f2430)}
+.sq .asof{text-align:center;margin-top:20px;font-size:15px}
+.map{position:relative;width:100%;aspect-ratio:16/10;border:1px solid var(--line,#e3e5ea)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sq .maplink{text-align:center;margin-top:12px}
+@media(max-width:560px){.stats{grid-template-columns:minmax(0,1fr)}.map{aspect-ratio:4/5}}
+.sep{display:block;line-height:2}.sep li{display:inline;margin:0!important;white-space:nowrap}.sep li:not(:last-child)::after{content:"|";margin:0 12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+  <a class="name" href="index.html">Jadrian Wooten</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <details class="menu"><summary>Teaching</summary><ul><li><a href="principlesofmicro.html">Principles of Microeconomics</a></li><li><a href="economicsofcrime.html">Economics of Crime</a></li></ul></details>
+    <a href="book.html">Book</a>
+    <a href="resources.html">Resources</a>
+    <a href="media.html">Media</a>
+    <a href="cv.pdf">CV</a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+<section class="pagehead">
+  <h1>Stadium Quest</h1>
+  <p class="soft lede">The fun side of what I do: visiting stadiums and learning their stories.</p>
+</section>
+<section class="sq">
+  <div class="text">
+    <p>I've always found the history behind stadiums fascinating. Some, like Fenway and Wrigley, have storied histories, yet other teams argue they can't be successful without the latest and greatest version. Some professional stadiums are relatively new, while colleges have played in theirs for decades. Pros can threaten to leave if they don't get upgrades, but colleges can't.</p>
+    <p>There are so many great stories, and so much history and economics behind stadiums, that it's hard not to love them.</p>
+  </div>
+</section>
+<section class="sq">
+  <div class="text">
+    <p>My original goal was to see every Division I FBS football stadium. At the time there were only about 125, so it seemed manageable. Then I started attending FCS games and loved them even more. The stadiums are smaller, the sightlines are intimate, and the atmosphere is just as fun. So I expanded the goal to all Division I football stadiums, which is now around 250.</p>
+    <p>Then I realized professional football isn't that different, and thankfully there aren't that many more of those stadiums. There was also a lot of crossover with baseball and soccer, so I've gone with the broadest definition of &ldquo;stadium.&rdquo;</p>
+  </div>
+</section>
+<section class="sq" aria-label="Stadiums visited">
+  <div class="stats">
+    <div><p class="num">161</p><p class="lbl">Football</p><p class="soft">Division I college and professional football in the US and Canada</p></div>
+    <div><p class="num">88</p><p class="lbl">Baseball</p><p class="soft">Major and Minor League Baseball and independent teams</p></div>
+    <div><p class="num">20</p><p class="lbl">Soccer</p><p class="soft">Professional men's and women's soccer clubs in the U.S.</p></div>
+  </div>
+</section>
+<section class="sq">
+  <div class="map"><iframe src="https://www.google.com/maps/d/embed?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b&amp;ehbc=2E312F" title="Map of stadiums Jadrian Wooten has visited" loading="lazy"></iframe></div>
+  <p class="soft maplink"><a href="https://www.google.com/maps/d/viewer?mid=15O0fgz7dEOJiCf8kxGwuL6lOyKRwrp_b" target="_blank" rel="noopener noreferrer" aria-label="Open the map in Google Maps (opens in a new tab)">Open the map in Google Maps</a></p>
+</section>
+<section class="row">
+  <h2>Hear more</h2>
+  <div>
+    <ul class="list">
+      <li><a href="https://www.youtube.com/watch?v=mJYAMzfFSk0" target="_blank" rel="noopener noreferrer" aria-label="What is Sports Economics (opens in a new tab)">What is Sports Economics</a><span class="meta">Virginia Tech Curious Conversations podcast, 2026</span></li>
+      <li><a href="https://onwardstate.com/2021/10/19/penn-state-professor-embarks-on-nationwide-stadium-tour/" target="_blank" rel="noopener noreferrer" aria-label="Penn State professor embarks on nationwide stadium tour (opens in a new tab)">Penn State professor embarks on nationwide stadium tour</a><span class="meta">Onward State, 2021</span></li>
+    </ul>
+  </div>
+</section>
+<section class="row">
+  <h2>Photos and threads</h2>
+  <div>
+    <p>I usually share more photos and thoughts in threads on social media, one for each season of travel.</p>
+    <ul class="list sep">
+      <li><a href="https://twitter.com/Wootenomics/status/1032037528818335744" target="_blank" rel="noopener noreferrer" aria-label="2018/2019 thread (opens in a new tab)">2018/2019 thread</a></li>
+      <li><a href="https://twitter.com/Wootenomics/status/1394644157650645001" target="_blank" rel="noopener noreferrer" aria-label="2021 thread (opens in a new tab)">2021 thread</a></li>
+      <li><a href="https://twitter.com/Wootenomics/status/1478743086754897921" target="_blank" rel="noopener noreferrer" aria-label="2022 thread (opens in a new tab)">2022 thread</a></li>
+      <li><a href="https://twitter.com/Wootenomics/status/1629121317273276418" target="_blank" rel="noopener noreferrer" aria-label="2023 thread (opens in a new tab)">2023 thread</a></li>
+      <li><a href="https://twitter.com/Wootenomics/status/1743029041962103082" target="_blank" rel="noopener noreferrer" aria-label="2024 thread (opens in a new tab)">2024 thread</a></li>
+      <li><a href="https://x.com/Wootenomics/status/1874455536810234172" target="_blank" rel="noopener noreferrer" aria-label="2025 thread (opens in a new tab)">2025 thread</a></li>
+      <li><a href="https://x.com/Wootenomics/status/2028122021662495124" target="_blank" rel="noopener noreferrer" aria-label="2026 thread (opens in a new tab)">2026 thread</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><nav class="wrap" aria-label="Profiles">
+  <a href="https://www.linkedin.com/pub/jadrian-wooten/22/670/373" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a>
+  <a href="https://www.instagram.com/wootenomics" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">Instagram</a>
+  <a href="https://www.facebook.com/Wootenomics" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)">Facebook</a>
+  <a href="https://www.twitter.com/Wootenomics" target="_blank" rel="noopener noreferrer" aria-label="Twitter (opens in a new tab)">Twitter</a>
+  <a href="https://scholar.google.com/citations?user=FUl4oMsAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)">Google Scholar</a>
+  <a href="https://orcid.org/0000-0002-7838-9349" target="_blank" rel="noopener noreferrer" aria-label="ORCID (opens in a new tab)">ORCID</a>
+</nav></footer>
+</body>
+</html>
